@@ -1,0 +1,504 @@
+{
+  "synthetic_data": true,
+  "seed": 20261218,
+  "data_quality": {
+    "raw_rows": 3232,
+    "clean_rows": 3186,
+    "dropped_rows": 46,
+    "retained_pct": 98.58,
+    "checks": {
+      "dropped_duplicate_customer_id": 32,
+      "dropped_impossible_monthly_charges": 3,
+      "dropped_invalid_tenure": 11,
+      "imputed_monthly_charges_median": 41,
+      "imputed_support_tickets_median": 16,
+      "imputed_total_charges_from_monthly_x_tenure": 35,
+      "imputed_usage_median": 14,
+      "normalised_churn_label": 14,
+      "normalised_contract_type": 13,
+      "payment_method_set_unknown": 27
+    },
+    "medians_used_for_imputation": {
+      "monthly_charges": 74.435,
+      "avg_monthly_usage_gb": 58.4,
+      "support_tickets_6m": 0
+    },
+    "missing_values_in_clean": {
+      "customer_id": 0,
+      "tenure_months": 0,
+      "contract_type": 0,
+      "monthly_charges": 0,
+      "total_charges": 0,
+      "internet_service": 0,
+      "phone_service": 0,
+      "streaming_tv": 0,
+      "tech_support": 0,
+      "payment_method": 0,
+      "support_tickets_6m": 0,
+      "avg_monthly_usage_gb": 0,
+      "paperless_billing": 0,
+      "churn": 0
+    }
+  },
+  "eda": {
+    "customers": 3186,
+    "churned": 1095,
+    "churn_rate": 0.3437,
+    "avg_monthly_charges": 70.98,
+    "median_monthly_charges": 74.44,
+    "monthly_charges_p90": 100.7,
+    "median_tenure_months": 21.0,
+    "by_contract": [
+      {
+        "group": "Month-to-month",
+        "customers": 1681,
+        "churned": 814,
+        "churn_rate": 0.4842,
+        "avg_monthly_charges": 71.38
+      },
+      {
+        "group": "One year",
+        "customers": 824,
+        "churned": 188,
+        "churn_rate": 0.2282,
+        "avg_monthly_charges": 70.71
+      },
+      {
+        "group": "Two year",
+        "customers": 681,
+        "churned": 93,
+        "churn_rate": 0.1366,
+        "avg_monthly_charges": 70.3
+      }
+    ],
+    "by_tenure_band": [
+      {
+        "group": "0\u20136",
+        "customers": 647,
+        "churned": 326,
+        "churn_rate": 0.5039,
+        "avg_monthly_charges": 70.97
+      },
+      {
+        "group": "7\u201312",
+        "customers": 462,
+        "churned": 205,
+        "churn_rate": 0.4437,
+        "avg_monthly_charges": 71.32
+      },
+      {
+        "group": "13\u201324",
+        "customers": 672,
+        "churned": 271,
+        "churn_rate": 0.4033,
+        "avg_monthly_charges": 71.91
+      },
+      {
+        "group": "25\u201348",
+        "customers": 776,
+        "churned": 217,
+        "churn_rate": 0.2796,
+        "avg_monthly_charges": 71.05
+      },
+      {
+        "group": "49+",
+        "customers": 629,
+        "churned": 76,
+        "churn_rate": 0.1208,
+        "avg_monthly_charges": 69.64
+      }
+    ],
+    "by_payment_method": [
+      {
+        "group": "Bank transfer",
+        "customers": 680,
+        "churned": 211,
+        "churn_rate": 0.3103,
+        "avg_monthly_charges": 72.57
+      },
+      {
+        "group": "Credit card",
+        "customers": 918,
+        "churned": 297,
+        "churn_rate": 0.3235,
+        "avg_monthly_charges": 70.35
+      },
+      {
+        "group": "Electronic check",
+        "customers": 1028,
+        "churned": 399,
+        "churn_rate": 0.3881,
+        "avg_monthly_charges": 71.51
+      },
+      {
+        "group": "Mailed check",
+        "customers": 533,
+        "churned": 180,
+        "churn_rate": 0.3377,
+        "avg_monthly_charges": 69.11
+      },
+      {
+        "group": "Unknown",
+        "customers": 27,
+        "churned": 8,
+        "churn_rate": 0.2963,
+        "avg_monthly_charges": 68.6
+      }
+    ],
+    "by_internet_service": [
+      {
+        "group": "DSL",
+        "customers": 1249,
+        "churned": 385,
+        "churn_rate": 0.3082,
+        "avg_monthly_charges": 66.52
+      },
+      {
+        "group": "Fiber optic",
+        "customers": 1360,
+        "churned": 591,
+        "churn_rate": 0.4346,
+        "avg_monthly_charges": 92.48
+      },
+      {
+        "group": "No internet",
+        "customers": 577,
+        "churned": 119,
+        "churn_rate": 0.2062,
+        "avg_monthly_charges": 29.96
+      }
+    ],
+    "by_tech_support": [
+      {
+        "group": "No",
+        "customers": 2209,
+        "churned": 774,
+        "churn_rate": 0.3504,
+        "avg_monthly_charges": 65.1
+      },
+      {
+        "group": "Yes",
+        "customers": 977,
+        "churned": 321,
+        "churn_rate": 0.3286,
+        "avg_monthly_charges": 84.26
+      }
+    ],
+    "correlations_with_churn": {
+      "tenure_months": -0.2956,
+      "monthly_charges": 0.1813,
+      "total_charges": -0.1925,
+      "support_tickets_6m": 0.1106,
+      "avg_monthly_usage_gb": 0.1158
+    }
+  },
+  "split": {
+    "train_rows": 2389,
+    "test_rows": 797,
+    "train_churn_rate": 0.3437,
+    "test_churn_rate": 0.3438,
+    "seed": 20261218,
+    "test_fraction": 0.25
+  },
+  "features": [
+    "tenure_months",
+    "monthly_charges",
+    "total_charges",
+    "support_tickets_6m",
+    "avg_monthly_usage_gb",
+    "phone_service",
+    "streaming_tv",
+    "tech_support",
+    "paperless_billing",
+    "contract_type=Month-to-month",
+    "contract_type=One year",
+    "contract_type=Two year",
+    "internet_service=DSL",
+    "internet_service=Fiber optic",
+    "internet_service=No internet",
+    "payment_method=Bank transfer",
+    "payment_method=Credit card",
+    "payment_method=Electronic check",
+    "payment_method=Mailed check",
+    "payment_method=Unknown"
+  ],
+  "models": {
+    "logistic_regression": {
+      "threshold": 0.5,
+      "accuracy": 0.767879548306148,
+      "precision": 0.6909871244635193,
+      "recall": 0.5875912408759124,
+      "specificity": 0.8623326959847036,
+      "f1": 0.6351084812623274,
+      "confusion_matrix": {
+        "tp": 161,
+        "fp": 72,
+        "tn": 451,
+        "fn": 113
+      },
+      "roc_auc": 0.8268900643396463,
+      "threshold_sweep": [
+        {
+          "threshold": 0.1,
+          "accuracy": 0.5219573400250941,
+          "precision": 0.41756548536209553,
+          "recall": 0.9890510948905109,
+          "f1": 0.5872156013001083
+        },
+        {
+          "threshold": 0.2,
+          "accuracy": 0.644918444165621,
+          "precision": 0.49105367793240556,
+          "recall": 0.9014598540145985,
+          "f1": 0.6357786357786357
+        },
+        {
+          "threshold": 0.3,
+          "accuracy": 0.7176913425345044,
+          "precision": 0.5614035087719298,
+          "recall": 0.8175182481751825,
+          "f1": 0.6656760772659733
+        },
+        {
+          "threshold": 0.4,
+          "accuracy": 0.7641154328732748,
+          "precision": 0.6369426751592356,
+          "recall": 0.7299270072992701,
+          "f1": 0.6802721088435374
+        },
+        {
+          "threshold": 0.5,
+          "accuracy": 0.767879548306148,
+          "precision": 0.6909871244635193,
+          "recall": 0.5875912408759124,
+          "f1": 0.6351084812623274
+        },
+        {
+          "threshold": 0.6,
+          "accuracy": 0.7540777917189461,
+          "precision": 0.7349397590361446,
+          "recall": 0.44525547445255476,
+          "f1": 0.5545454545454546
+        },
+        {
+          "threshold": 0.7,
+          "accuracy": 0.7214554579673776,
+          "precision": 0.8333333333333334,
+          "recall": 0.23722627737226276,
+          "f1": 0.3693181818181818
+        },
+        {
+          "threshold": 0.8,
+          "accuracy": 0.671267252195734,
+          "precision": 0.7307692307692307,
+          "recall": 0.06934306569343066,
+          "f1": 0.12666666666666668
+        },
+        {
+          "threshold": 0.9,
+          "accuracy": 0.657465495608532,
+          "precision": 1.0,
+          "recall": 0.0036496350364963502,
+          "f1": 0.007272727272727273
+        }
+      ]
+    },
+    "naive_bayes": {
+      "threshold": 0.5,
+      "accuracy": 0.7327478042659975,
+      "precision": 0.5980707395498392,
+      "recall": 0.6788321167883211,
+      "specificity": 0.7609942638623327,
+      "f1": 0.6358974358974359,
+      "confusion_matrix": {
+        "tp": 186,
+        "fp": 125,
+        "tn": 398,
+        "fn": 88
+      },
+      "roc_auc": 0.8046712537159286,
+      "threshold_sweep": [
+        {
+          "threshold": 0.1,
+          "accuracy": 0.6562107904642409,
+          "precision": 0.5,
+          "recall": 0.8576642335766423,
+          "f1": 0.631720430107527
+        },
+        {
+          "threshold": 0.2,
+          "accuracy": 0.698870765370138,
+          "precision": 0.5431472081218274,
+          "recall": 0.781021897810219,
+          "f1": 0.6407185628742514
+        },
+        {
+          "threshold": 0.3,
+          "accuracy": 0.7189460476787954,
+          "precision": 0.5698324022346368,
+          "recall": 0.7445255474452555,
+          "f1": 0.6455696202531644
+        },
+        {
+          "threshold": 0.4,
+          "accuracy": 0.7352572145545797,
+          "precision": 0.595166163141994,
+          "recall": 0.718978102189781,
+          "f1": 0.6512396694214876
+        },
+        {
+          "threshold": 0.5,
+          "accuracy": 0.7327478042659975,
+          "precision": 0.5980707395498392,
+          "recall": 0.6788321167883211,
+          "f1": 0.6358974358974359
+        },
+        {
+          "threshold": 0.6,
+          "accuracy": 0.7427854454203262,
+          "precision": 0.6193771626297578,
+          "recall": 0.6532846715328468,
+          "f1": 0.635879218472469
+        },
+        {
+          "threshold": 0.7,
+          "accuracy": 0.7528230865746549,
+          "precision": 0.6533864541832669,
+          "recall": 0.5985401459854015,
+          "f1": 0.6247619047619049
+        },
+        {
+          "threshold": 0.8,
+          "accuracy": 0.7578419071518193,
+          "precision": 0.7014925373134329,
+          "recall": 0.5145985401459854,
+          "f1": 0.5936842105263158
+        },
+        {
+          "threshold": 0.9,
+          "accuracy": 0.7465495608531995,
+          "precision": 0.7535211267605634,
+          "recall": 0.3905109489051095,
+          "f1": 0.5144230769230769
+        }
+      ]
+    }
+  },
+  "logistic_regression_coefficients": [
+    {
+      "feature": "contract_type=Two year",
+      "weight": -1.0893
+    },
+    {
+      "feature": "contract_type=Month-to-month",
+      "weight": 0.8632
+    },
+    {
+      "feature": "tenure_months",
+      "weight": -0.8258
+    },
+    {
+      "feature": "tech_support",
+      "weight": -0.5265
+    },
+    {
+      "feature": "monthly_charges",
+      "weight": 0.4947
+    },
+    {
+      "feature": "contract_type=One year",
+      "weight": -0.4743
+    },
+    {
+      "feature": "internet_service=DSL",
+      "weight": -0.3572
+    },
+    {
+      "feature": "internet_service=No internet",
+      "weight": -0.3521
+    },
+    {
+      "feature": "payment_method=Bank transfer",
+      "weight": -0.3396
+    },
+    {
+      "feature": "support_tickets_6m",
+      "weight": 0.2751
+    },
+    {
+      "feature": "payment_method=Mailed check",
+      "weight": -0.2583
+    },
+    {
+      "feature": "payment_method=Credit card",
+      "weight": -0.2559
+    },
+    {
+      "feature": "paperless_billing",
+      "weight": 0.2412
+    },
+    {
+      "feature": "payment_method=Electronic check",
+      "weight": 0.1908
+    },
+    {
+      "feature": "avg_monthly_usage_gb",
+      "weight": -0.088
+    },
+    {
+      "feature": "phone_service",
+      "weight": 0.0426
+    },
+    {
+      "feature": "streaming_tv",
+      "weight": 0.041
+    },
+    {
+      "feature": "payment_method=Unknown",
+      "weight": -0.0372
+    },
+    {
+      "feature": "total_charges",
+      "weight": -0.0258
+    },
+    {
+      "feature": "internet_service=Fiber optic",
+      "weight": 0.009
+    }
+  ],
+  "logistic_regression_final_train_loss": 0.5072,
+  "segments": {
+    "segments": {
+      "Low": {
+        "customers": 1585,
+        "share_pct": 49.75,
+        "observed_churn_rate": 0.1401,
+        "avg_predicted_probability": 0.1443,
+        "monthly_revenue": 101167.07,
+        "expected_monthly_revenue_at_risk": 15470.25,
+        "annualised_revenue_at_risk": 185643.02
+      },
+      "Medium": {
+        "customers": 990,
+        "share_pct": 31.07,
+        "observed_churn_rate": 0.4323,
+        "avg_predicted_probability": 0.4373,
+        "monthly_revenue": 72252.26,
+        "expected_monthly_revenue_at_risk": 31623.77,
+        "annualised_revenue_at_risk": 379485.25
+      },
+      "High": {
+        "customers": 611,
+        "share_pct": 19.18,
+        "observed_churn_rate": 0.7283,
+        "avg_predicted_probability": 0.7172,
+        "monthly_revenue": 52711.42,
+        "expected_monthly_revenue_at_risk": 38043.13,
+        "annualised_revenue_at_risk": 456517.58
+      }
+    },
+    "total_expected_monthly_revenue_at_risk": 85137.15,
+    "total_annualised_revenue_at_risk": 1021645.8,
+    "definition": "Low p<0.30, Medium 0.30<=p<0.60, High p>=0.60 (logistic-regression probability, full clean base)"
+  }
+}

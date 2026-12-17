@@ -1,0 +1,7 @@
+services:
+  analysis:
+    build: .
+    # Persist generated outputs (report/, data/) back to the host checkout.
+    volumes:
+      - ./report:/app/report
+      - ./data:/app/data

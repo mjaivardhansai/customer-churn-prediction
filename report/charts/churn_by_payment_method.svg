@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="236" font-family="sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="16" y="28" font-size="16" font-weight="bold">Churn rate by payment method</text>
+<text x="16" y="46" font-size="11" fill="#666">Synthetic data</text>
+<text x="16" y="76" font-size="12">Bank transfer</text>
+<rect x="190" y="60" width="287.8" height="20" rx="4" fill="#7d5ba6"/>
+<text x="483.8" y="76" font-size="12">31.0% (n=680)</text>
+<text x="16" y="112" font-size="12">Credit card</text>
+<rect x="190" y="96" width="300.1" height="20" rx="4" fill="#7d5ba6"/>
+<text x="496.1" y="112" font-size="12">32.4% (n=918)</text>
+<text x="16" y="148" font-size="12">Electronic check</text>
+<rect x="190" y="132" width="360.0" height="20" rx="4" fill="#7d5ba6"/>
+<text x="556.0" y="148" font-size="12">38.8% (n=1028)</text>
+<text x="16" y="184" font-size="12">Mailed check</text>
+<rect x="190" y="168" width="313.2" height="20" rx="4" fill="#7d5ba6"/>
+<text x="509.2" y="184" font-size="12">33.8% (n=533)</text>
+<text x="16" y="220" font-size="12">Unknown</text>
+<rect x="190" y="204" width="274.8" height="20" rx="4" fill="#7d5ba6"/>
+<text x="470.8" y="220" font-size="12">29.6% (n=27)</text>
+</svg>
